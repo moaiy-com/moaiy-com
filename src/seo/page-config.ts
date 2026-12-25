@@ -1,3 +1,4 @@
+import { licenseSummary, productLicense } from './license-copy';
 import { release } from './release';
 
 export interface SeoSchema {
@@ -48,7 +49,7 @@ const organizationSchema: SeoSchema = {
   url: SITE_URL,
   logo: `${SITE_URL}${BRAND_LOGO}`,
   description:
-    'Open-source project building Moaiy, a native macOS app for drag-and-drop OpenPGP file encryption.',
+    'Source-available project building Moaiy, a native macOS app for drag-and-drop OpenPGP file encryption.',
   email: 'support@moaiy.com',
   sameAs: ['https://github.com/moaiy-com/moaiy', 'https://x.com/moaiycom'],
 };
@@ -73,13 +74,7 @@ const softwareApplicationSchema: SeoSchema = {
   applicationCategory: 'SecurityApplication',
   applicationSubCategory: 'File Encryption Software',
   operatingSystem: release.operatingSystem,
-  isAccessibleForFree: true,
-  license: 'https://opensource.org/licenses/MIT',
-  offers: {
-    '@type': 'Offer',
-    price: 0,
-    priceCurrency: 'USD',
-  },
+  license: productLicense.url,
   softwareVersion: release.version,
   url: SITE_URL,
   downloadUrl: release.releaseUrl,
@@ -95,10 +90,10 @@ const softwareApplicationSchema: SeoSchema = {
     'Visual OpenPGP Key Manager for generating, importing, and exporting keys without terminal commands',
     'OpenPGP smart card and hardware security key (YubiKey) support',
     '100% local processing on your Mac with zero cloud uploads',
-    'Free and open-source under the MIT License',
+    'Source-available for security and code review; Elastic License 2.0 from the next commercial release',
   ],
   description:
-    'Moaiy is a free and open-source native macOS app for drag-and-drop OpenPGP file encryption and decryption.',
+    'Moaiy is a source-available native macOS app for drag-and-drop OpenPGP file encryption and decryption.',
 };
 
 function breadcrumbSchema(entries: Array<{ name: string; path: string }>): SeoSchema {
@@ -152,7 +147,7 @@ const docsFaqSchema: SeoSchema = {
       name: 'What is Moaiy?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Moaiy is a free and open-source native macOS app that lets you encrypt and decrypt files with simple drag-and-drop steps.',
+        text: 'Moaiy is a source-available native macOS app that lets you encrypt and decrypt files with simple drag-and-drop steps. Source code is public for security and code review.',
       },
     },
     {
@@ -196,10 +191,10 @@ const gpgAlternativeFaqSchema: SeoSchema = {
     },
     {
       '@type': 'Question',
-      name: 'Is Moaiy free and open source?',
+      name: 'Is Moaiy open source?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Moaiy is 100% free and distributed under the MIT License with public source code on GitHub.',
+        text: licenseSummary,
       },
     },
   ],
@@ -209,7 +204,7 @@ export const pageSeo: Record<string, SeoPageConfig> = {
   home: {
     title: 'Moaiy | Drag-and-Drop File Encryption for macOS',
     description:
-      'Encrypt files on macOS with drag and drop—no command line needed. Moaiy is free, open source, and built for local privacy.',
+      'Encrypt files on macOS with drag and drop—no command line needed. Moaiy is source-available and built for local privacy.',
     canonicalPath: '/',
     ogImage: DEFAULT_OG_IMAGE,
     currentPage: 'home',
@@ -294,7 +289,7 @@ export const pageSeo: Record<string, SeoPageConfig> = {
     ],
   },
   about: {
-    title: 'About Moaiy | Simple, Open-Source File Protection for Mac',
+    title: 'About Moaiy | Simple, Source-Available File Protection for Mac',
     description:
       'Learn the story behind Moaiy and our mission to make local OpenPGP file encryption effortless, visual, and transparent on macOS.',
     canonicalPath: '/about/',
@@ -329,7 +324,7 @@ export const pageSeo: Record<string, SeoPageConfig> = {
   },
   terms: {
     title: 'Terms of Use - Moaiy',
-    description: 'Terms for using moaiy.com documentation, resources, and open-source software releases.',
+    description: 'Terms for using moaiy.com documentation, resources, and source-available software releases.',
     canonicalPath: '/terms/',
     ogImage: DEFAULT_OG_IMAGE,
     currentPage: 'terms',

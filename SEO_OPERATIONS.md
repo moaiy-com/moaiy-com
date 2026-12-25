@@ -45,7 +45,7 @@ Execute manually during each release cycle:
 2. Publish release summary and backlink to:
    - `https://moaiy.com/docs/`
    - `https://moaiy.com/download/`
-3. Submit/update listings in relevant open-source/privacy software directories.
+3. Submit/update listings in relevant privacy and source-available software directories.
 
 ## Acceptance Checklist
 

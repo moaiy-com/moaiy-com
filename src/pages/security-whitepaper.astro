@@ -25,7 +25,7 @@ const seo = pageSeo.securityWhitepaper;
               Moaiy is a native macOS application designed to lower the operational barrier to RFC 4880 OpenPGP file encryption. In real-world security incidents, data exposure rarely happens because modern cryptographic primitives (such as AES-256, RSA-4096, or Curve25519) are broken mathematically; instead, exposure occurs because users skip encryption altogether due to complex command-line tooling, or because they upload unencrypted files to third-party cloud vaults.
             </p>
             <p>
-              Moaiy’s security architecture is built around three strict invariants: <strong>(1) 100% local execution on the user’s Mac</strong> with zero network transmission of plaintext or key material, <strong>(2) strict adherence to interoperable OpenPGP standards</strong> rather than custom cryptographic schemes, and <strong>(3) full source-code and release-channel auditability</strong> under the MIT License.
+              Moaiy’s security architecture is built around three strict invariants: <strong>(1) 100% local execution on the user’s Mac</strong> with zero network transmission of plaintext or key material, <strong>(2) strict adherence to interoperable OpenPGP standards</strong> rather than custom cryptographic schemes, and <strong>(3) full source-code and release-channel auditability</strong>. Moaiy is source-available for external review. Elastic License 2.0 applies from the next commercial release; official releases through v1.0.7 remain under the MIT License.
             </p>
           </div>
         </Panel>
@@ -77,7 +77,7 @@ const seo = pageSeo.securityWhitepaper;
             Because local encryption software must be trusted at installation time, Moaiy enforces a transparent distribution workflow:
           </p>
           <ul class="list-compact mt-3">
-            <li>All source code commits, pull requests, and build configurations are publicly inspectable in the official GitHub repository (<a href="https://github.com/moaiy-com/moaiy" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">github.com/moaiy-com/moaiy</a>).</li>
+            <li>All source code commits and build configurations are publicly inspectable in the official GitHub repository (<a href="https://github.com/moaiy-com/moaiy" target="_blank" rel="noopener noreferrer" class="text-accent-primary hover:underline">github.com/moaiy-com/moaiy</a>). Public source is for external security and code review. External pull requests are not accepted; bug reports and security feedback are welcome via GitHub Issues and <a href="mailto:security@moaiy.com" class="text-accent-primary hover:underline">security@moaiy.com</a>.</li>
             <li>Official macOS binaries are published exclusively on GitHub Releases alongside SHA-256 checksums so users can verify binary integrity using macOS’s built-in <code>shasum -a 256</code> tool prior to execution.</li>
             <li>Users and organizations with strict compliance requirements can compile <code>Moaiy.app</code> directly from source in Xcode without third-party binary dependencies.</li>
           </ul>
