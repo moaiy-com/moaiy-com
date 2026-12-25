@@ -182,7 +182,7 @@ const [docsPreFaqAd] = adPlacementMap.docs;
       <Panel class="mt-12">
         <h2 class="font-heading text-2xl font-semibold text-text-primary md:text-3xl">Build from source in Xcode (optional)</h2>
         <p class="mt-3 text-sm leading-relaxed text-text-secondary">
-          Developers and security reviewers who prefer to inspect and compile the native macOS app themselves can build directly from the public Xcode project:
+          The public repository is published for security and code review. Developers and security reviewers who prefer to inspect and compile the native macOS app themselves can build directly from the public Xcode project. External pull requests are not accepted.
         </p>
         <div class="code-block">
           <div>git clone https://github.com/moaiy-com/moaiy.git</div>
@@ -193,7 +193,7 @@ const [docsPreFaqAd] = adPlacementMap.docs;
 
       <section class="link-grid">
         <LinkCard href="https://github.com/moaiy-com/moaiy/blob/main/README.md" target="_blank" title="README" description="Project overview and repository guide." />
-        <LinkCard href="https://github.com/moaiy-com/moaiy/blob/main/CONTRIBUTING.md" target="_blank" title="CONTRIBUTING" description="How to contribute and submit improvements." />
+        <LinkCard href="https://github.com/moaiy-com/moaiy/issues" target="_blank" title="Feedback" description="Report bugs on GitHub Issues. Public source is for review; external pull requests are not accepted." />
         <LinkCard href="https://github.com/moaiy-com/moaiy/blob/main/SECURITY.md" target="_blank" title="SECURITY" description="How to report security issues privately." />
       </section>
 
@@ -203,7 +203,7 @@ const [docsPreFaqAd] = adPlacementMap.docs;
         <h2 class="mb-4 font-heading text-2xl font-semibold text-text-primary md:text-3xl">Frequently asked questions</h2>
         <details class="rounded-lg border border-line-strong bg-bg-secondary/65">
           <summary class="cursor-pointer px-5 py-3 text-sm font-semibold text-text-primary">What is Moaiy?</summary>
-          <p class="px-5 pb-4 text-sm leading-relaxed text-text-secondary">Moaiy is a free, open-source (MIT License) native macOS app that lets you encrypt and decrypt files using standard OpenPGP with simple drag-and-drop steps.</p>
+          <p class="px-5 pb-4 text-sm leading-relaxed text-text-secondary">Moaiy is a source-available native macOS app that lets you encrypt and decrypt files using standard OpenPGP with simple drag-and-drop steps. Source code is public for security and code review. Elastic License 2.0 applies from the next commercial release; official releases through v1.0.7 remain under the MIT License.</p>
         </details>
         <details class="rounded-lg border border-line-strong bg-bg-secondary/65">
           <summary class="cursor-pointer px-5 py-3 text-sm font-semibold text-text-primary">Do I need to use the Terminal or command line?</summary>
@@ -224,6 +224,10 @@ const [docsPreFaqAd] = adPlacementMap.docs;
         <details class="rounded-lg border border-line-strong bg-bg-secondary/65">
           <summary class="cursor-pointer px-5 py-3 text-sm font-semibold text-text-primary">What happens if I forget my passphrase or lose my private key?</summary>
           <p class="px-5 pb-4 text-sm leading-relaxed text-text-secondary">Because Moaiy is a true zero-knowledge local application with no central server or backdoor, we cannot reset your passphrase or recover a lost private key. Always keep an offline backup in a secure location.</p>
+        </details>
+        <details class="rounded-lg border border-line-strong bg-bg-secondary/65">
+          <summary class="cursor-pointer px-5 py-3 text-sm font-semibold text-text-primary">Does Moaiy accept external pull requests?</summary>
+          <p class="px-5 pb-4 text-sm leading-relaxed text-text-secondary">No. Public source is published for security and code review. Bug reports are welcome on GitHub Issues, and security reports should go to <a href="mailto:security@moaiy.com" class="text-accent-primary hover:underline">security@moaiy.com</a>.</p>
         </details>
       </section>
     </div>
